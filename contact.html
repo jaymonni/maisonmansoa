@@ -6,6 +6,7 @@
   <meta name="description" content="Contacter Maison Mansoa et retrouver les informations pratiques de la boutique artisanale.">
   <title>Contact — Maison Mansoa</title>
   <link rel="stylesheet" href="css/style.css?v=20261010-42">
+  <style>.mansoa-message-widget{z-index:10000!important}.mansoa-message-panel{box-sizing:border-box;max-height:min(520px,calc(100dvh - 100px))!important;padding:14px!important}.mansoa-message-panel p{margin:6px 0}.mansoa-message-panel #chatLog{display:flex;flex-direction:column;gap:6px;max-height:150px!important}.mansoa-message-panel .chat-bubble{padding:9px 12px;border-radius:12px;background:#f0e9df;max-width:85%;align-self:flex-start;white-space:pre-wrap}.mansoa-message-panel .chat-bubble.visitor{background:#dcebe1;align-self:flex-end}.chat-bubble small{display:block;font-size:10px;margin-top:5px;color:#555}.mansoa-message-panel textarea{box-sizing:border-box;resize:vertical}.mansoa-message-panel:not([hidden]){display:flex!important;flex-direction:column;overflow:hidden!important;max-height:calc(100dvh - 110px)!important;width:min(390px,calc(100vw - 32px))!important}.mansoa-message-head{flex-shrink:0}.mansoa-message-panel form{display:flex;flex-direction:column;min-height:0;gap:4px;overflow:auto}.mansoa-message-panel #chatLog{flex:1 1 150px;min-height:65px;overflow:auto!important}.mansoa-message-panel .mansoa-message-note{font-size:10px;flex-shrink:0}.mansoa-message-panel textarea{min-height:48px}.mansoa-message-panel input[readonly]{background:#f5f0e9}@media(max-height:650px){.mansoa-message-panel form{overflow:auto}}.visitor-unread{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 5px;margin-left:8px;border-radius:50%;background:#a94e37;color:white;font-size:13px;font-weight:bold}.visitor-unread[hidden]{display:none!important}</style>
 </head>
 <body>
   <header class="site-header">
@@ -40,7 +41,7 @@
         <h2>Écrivez-nous</h2>
         <p>Vous souhaitez un renseignement sur un article ou une création ? N'hésitez pas à nous écrire.</p>
         <p class="contact-muted"><a href="mailto:gineste-garcia.nathalie@hotmail.com">gineste-garcia.nathalie@hotmail.com</a></p>
-        <p>Vous pouvez aussi nous laisser un message grâce au bouton « Écrire un message » en bas de la page. Réponse par e-mail dès que possible.</p>
+        <p>Vous pouvez aussi nous laisser un message grâce au bouton « Écrire un message » en bas de la page. Pour lire la réponse, revenez sur cette page avec le même navigateur.</p>
         <a href="boutique.html">Découvrir la boutique →</a>
       </div>
       <div class="contact-panel contact-panel-light">
@@ -106,17 +107,17 @@
   <button type="button" id="mansoaMessageToggle" class="mansoa-message-toggle" aria-expanded="false" aria-controls="mansoaMessagePanel">✉ Écrire un message</button>
   <section id="mansoaMessagePanel" class="mansoa-message-panel" aria-label="Écrire à Maison Mansoa" hidden>
     <div class="mansoa-message-head"><strong>Un petit mot à Maison Mansoa ♡</strong><button type="button" id="mansoaMessageClose" aria-label="Fermer">×</button></div>
-    <p>Posez votre question ici. Votre application de messagerie s'ouvrira pour envoyer le message par e-mail. Ce service n'est pas un chat en direct.</p>
+    <p>Bonjour et bienvenue chez Maison Mansoa ♡ Posez votre question, nous vous répondrons dès que possible, même si nous ne sommes pas disponibles immédiatement.</p>
     <form id="mansoaMessageForm">
       <label for="mansoaMessageName">Votre prénom</label><input id="mansoaMessageName" maxlength="80" autocomplete="given-name" required>
-      <label for="mansoaMessageEmail">Votre e-mail</label><input id="mansoaMessageEmail" type="email" maxlength="200" autocomplete="email" required>
-      <label for="mansoaMessageText">Votre message</label><textarea id="mansoaMessageText" rows="4" maxlength="2000" required></textarea>
-      <button type="submit">Préparer mon e-mail →</button>
+      <div id="chatLog" role="log" style="max-height:180px;overflow:auto;overflow-wrap:anywhere;white-space:pre-wrap"></div><p id="chatStatus" role="status"></p>
+      <label for="mansoaMessageText">Votre message</label><textarea id="mansoaMessageText" rows="2" maxlength="2000" required></textarea>
+      <button type="submit" disabled>Envoyer mon message →</button>
     </form>
-    <p class="mansoa-message-note">Aucune donnée n'est enregistrée sur ce site. L'envoi se fait depuis votre messagerie.</p>
+    <p class="mansoa-message-note">Revenez avec le même navigateur pour lire la réponse. <a href="confidentialite.html#messagerie">Confidentialité de la messagerie</a>.</p>
   </section>
 </div>
 <link rel="stylesheet" href="css/messagerie.css?v=1">
-<script src="js/messagerie.js?v=1" defer></script>
+<script type="module" src="js/chat-client.js?v=4"></script>
 </body>
 </html>
