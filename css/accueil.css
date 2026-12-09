@@ -25,6 +25,7 @@
 .editorial-header .language-switch {
   grid-area: language;
   justify-self: start;
+  margin: 0;
   display: flex;
   gap: 6px;
   padding: 0;
@@ -64,7 +65,7 @@
 }
 
 .editorial-actions a,
-.editorial-actions button {
+.editorial-actions #cartButton {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -76,6 +77,15 @@
   background: transparent;
   color: inherit;
   text-decoration: none;
+}
+
+body .editorial-actions #cartButton {
+  position: static !important;
+  box-shadow: none;
+}
+
+.editorial-actions #cartButton::before {
+  content: none;
 }
 
 .editorial-actions strong {
@@ -146,9 +156,9 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1.32;
+  aspect-ratio: 1.23;
   object-fit: cover;
-  object-position: center 62%;
+  object-position: center 53%;
 }
 
 .editorial-copy h1 {
