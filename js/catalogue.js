@@ -246,7 +246,10 @@ productSort?.addEventListener("change", () => displayProducts(getVisibleProducts
 
 
 function filterProducts(category) {
-  if (document.body.classList.contains("homepage-latest")) { displayProducts([...products].slice(-10).reverse()); return; }
+  if (document.body.classList.contains("homepage-latest")) {
+    displayProducts(products.slice(-3).reverse());
+    return;
+  }
   activeCategory = allowedCategories.has(category) ? category : "all";
   const url = new URL(window.location.href);
   if (activeCategory === "all") url.searchParams.delete("categorie");
@@ -419,10 +422,8 @@ if (
 
 // -----------------------------------------------------
 // PREMIER AFFICHAGE
-if (document.querySelector(".home-shop-intro")) {
-  displayProducts([...products].slice(-10).reverse());
-} else {
-  filterProducts(activeCategory);
+filterProducts(activeCategory);
+if (!document.body.classList.contains("homepage-latest")) {
   if (favoritesOnly.getAttribute("aria-pressed")==="true") {
     if(shopTitle) shopTitle.textContent="Mes favoris ♡";
     if(emptyMessage) emptyMessage.textContent="Aucun favori pour le moment. Touchez le cœur d’une création pour l’ajouter.";

@@ -129,6 +129,10 @@
     "⌂ Expédition depuis la France":"⌂ Ships from France",
     "Création introuvable":"Creation not found",
     "Cette création n'est plus disponible ou l'adresse est incorrecte.":"This creation is no longer available or the address is incorrect.",
+    "Sacs et pochettes cousus main":"Handmade bags and pouches",
+    "Découvrir la collection":"Explore the collection",
+    "De nouvelles créations arrivent bientôt.":"New creations are coming soon.",
+    "Sac bandoulière à rayures bleu et blanc, esprit marin":"Blue and white striped nautical crossbody bag",
     "Retour à la boutique":"Back to the boutique"
   };
   const entries = Object.entries(translations).sort((a,b)=>b[0].length-a[0].length);
