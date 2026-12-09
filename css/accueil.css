@@ -16,8 +16,7 @@
 }
 
 .editorial-header,
-.editorial-hero,
-.homepage-latest .editorial-shop {
+.editorial-hero {
   max-width: 1450px;
   margin-inline: auto;
   padding-inline: var(--editorial-gutter);
@@ -168,8 +167,8 @@ body .editorial-actions #cartButton {
   width: 100%;
   height: auto;
   padding: clamp(10px, 1.05vw, 16px);
-  border: 1px solid #bbb09c;
-  outline: 1px solid #ded5c7;
+  border: 3px solid #59604a;
+  outline: 1px solid #c5baa4;
   outline-offset: -6px;
   background: #fffaf0;
   box-shadow: 0 5px 16px rgb(61 43 26 / 8%);
@@ -199,7 +198,6 @@ body .editorial-actions #cartButton {
 }
 
 .homepage-latest .editorial-shop {
-  max-width: 1016px;
   padding-block: clamp(32px, 4vw, 60px);
   border-top: 0;
 }
@@ -212,14 +210,18 @@ body .editorial-actions #cartButton {
 }
 
 .homepage-latest .editorial-shop .product-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  max-width: none;
-  gap: clamp(12px, 2vw, 30px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.editorial-shop .product-card {
+  flex: 0 0 calc((100% - (var(--catalogue-columns) - 1) * var(--catalogue-gap)) / var(--catalogue-columns));
 }
 
 .editorial-shop .product-card,
 .editorial-shop .product-card:hover {
-  border: 0;
+  border-color: transparent;
   border-radius: 0;
   box-shadow: none;
   background: transparent;
@@ -263,14 +265,4 @@ body .editorial-actions #cartButton {
     font-size: clamp(30px, 7vw, 40px);
   }
 
-  .homepage-latest .editorial-shop .product-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 420px) {
-  .homepage-latest .editorial-shop .product-grid {
-    grid-template-columns: 1fr;
-    max-width: 290px;
-  }
 }
