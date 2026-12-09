@@ -560,6 +560,16 @@ a:focus-visible,button:focus-visible {outline-color:var(--forest);}
 
 /* Accueil : vitrine des 10 dernières créations */
 .home-shop-intro{text-align:center;color:var(--muted);margin:0 auto 24px;font-size:14px}
+.home-collections .filter-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+}
+.home-collections .filter-button:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 3px;
+}
 .all-products-link{display:table;margin:30px auto 0;padding:13px 25px;background:var(--forest);color:white;text-decoration:none;font-size:14px;font-weight:700;border-radius:999px}
 .all-products-link:hover{background:var(--forest-deep);color:white}
 .boutique-page .shop{padding-top:45px;padding-bottom:85px}
