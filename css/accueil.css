@@ -167,6 +167,10 @@ body .editorial-actions #cartButton {
   display: block;
   width: 100%;
   height: auto;
+  padding: clamp(4px, .55vw, 8px);
+  border: 1px solid #e3dbcf;
+  background: #fffdf8;
+  box-shadow: 0 12px 28px rgb(61 43 26 / 12%);
 }
 
 .editorial-copy h1 {
@@ -193,6 +197,7 @@ body .editorial-actions #cartButton {
 }
 
 .homepage-latest .editorial-shop {
+  max-width: 1216px;
   padding-block: clamp(32px, 4vw, 60px);
   border-top: 0;
 }
